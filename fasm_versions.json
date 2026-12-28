@@ -1154,6 +1154,14 @@
 		"fasmg": {
 			"versions": [
 				{
+					"name": "lexx",
+					"hashes": {
+						"windows": "546e239a6c0e8eecab2e19250929f2c83b4acc66337444b35bb21c83dd53348de1dd7fd269939fa669e83dd0771a9e95bf8e2fa2268fb37144c9f196c51e16ab",
+						"linux": "546e239a6c0e8eecab2e19250929f2c83b4acc66337444b35bb21c83dd53348de1dd7fd269939fa669e83dd0771a9e95bf8e2fa2268fb37144c9f196c51e16ab",
+						"unix": "546e239a6c0e8eecab2e19250929f2c83b4acc66337444b35bb21c83dd53348de1dd7fd269939fa669e83dd0771a9e95bf8e2fa2268fb37144c9f196c51e16ab"
+					}
+				},
+				{
 					"name": "l8vn",
 					"hashes": {
 						"windows": "409e6ee0bff5e24e8c7c7d1dbe62f9db67ffa32fbd6ba77c4dc7ab51c0ee3c12f59f3c723860a20946315745b2f018f017b28fbcdbe3ec8f9038c5327df8c1f6",
